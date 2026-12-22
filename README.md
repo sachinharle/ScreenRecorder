@@ -18,3 +18,7 @@ While recording, a `.recording.mov` file sits in the save folder. It is replaced
 ## Test
 
     swift test
+
+## License
+
+[MIT](LICENSE)
